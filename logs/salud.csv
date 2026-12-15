@@ -62,3 +62,4 @@ fecha_utc,corrida,estado,motivo,segundos,tareas_ok,tareas_fallo,tareas_omitidas,
 2026-12-12T03:58:49+00:00,48928069800,rojo,29 días sin dato real (máximo 3): fallo silencioso,1.7,9,0,0,True,29
 2026-12-13T02:35:42+00:00,49057096349,rojo,30 días sin dato real (máximo 3): fallo silencioso,9.7,9,0,0,True,30
 2026-12-14T02:22:01+00:00,49197839854,rojo,31 días sin dato real (máximo 3): fallo silencioso,3.8,9,0,0,True,31
+2026-12-15T08:19:59+00:00,49496221989,rojo,32 días sin dato real (máximo 3): fallo silencioso,1.6,9,0,0,True,32
