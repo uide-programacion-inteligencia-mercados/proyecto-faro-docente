@@ -940,3 +940,19 @@
 {"momento_utc": "2026-12-17T17:06:23+00:00", "corrida": "50109293049", "nivel": "INFO", "tarea": "reporte_pdf", "evento": "PDF generado", "archivo": "reporte_2026-12-17.pdf", "paginas": 2, "kb": 62}
 {"momento_utc": "2026-12-17T17:06:23+00:00", "corrida": "50109293049", "nivel": "INFO", "tarea": "reportar_pdf", "evento": "terminó bien", "intentos": 1, "segundos": 1.0}
 {"momento_utc": "2026-12-17T17:06:23+00:00", "corrida": "50109293049", "nivel": "ERROR", "tarea": "monitoreo", "evento": "semáforo ROJO: 34 días sin dato real (máximo 3): fallo silencioso"}
+{"momento_utc": "2026-12-18T16:38:05+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "renovar_respaldo", "evento": "copia de seguridad actualizada con datos reales", "fuentes": "remax"}
+{"momento_utc": "2026-12-18T16:38:12+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "pipeline", "evento": "inicio de la corrida", "modo": "auto", "simulacro": false}
+{"momento_utc": "2026-12-18T16:38:42+00:00", "corrida": "50340044022", "nivel": "WARNING", "tarea": "banco_mundial", "evento": "la fuente no contestó: usé el respaldo (plan B)", "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)"}
+{"momento_utc": "2026-12-18T16:38:42+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "banco_mundial", "evento": "terminó bien", "intentos": 1, "segundos": 30.1}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "fmi", "evento": "terminó bien", "intentos": 1, "segundos": 0.5}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "WARNING", "tarea": "remax", "evento": "la fuente no contestó: usé el respaldo (plan B)", "error": "403 Client Error: Forbidden for url: https://api-ec.redremax.com/remaxweb-ec/api/listings/findAllWithEntrepreneurships?page=0&pageSize=100&sort=-createdAt&in=operationId%3A1%2C2"}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "remax", "evento": "terminó bien", "intentos": 1, "segundos": 0.2}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "limpiar", "evento": "terminó bien", "intentos": 1, "segundos": 0.0}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "control_calidad", "evento": "datos aprobados", "anuncios": 106, "mediana_m2": 605}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "control_calidad", "evento": "terminó bien", "intentos": 1, "segundos": 0.0}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "analizar", "evento": "terminó bien", "intentos": 1, "segundos": 0.0}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "renovar_respaldo", "evento": "terminó bien", "intentos": 1, "segundos": 0.0}
+{"momento_utc": "2026-12-18T16:38:43+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "reportar", "evento": "terminó bien", "intentos": 1, "segundos": 0.1}
+{"momento_utc": "2026-12-18T16:38:44+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "reporte_pdf", "evento": "PDF generado", "archivo": "reporte_2026-12-18.pdf", "paginas": 2, "kb": 62}
+{"momento_utc": "2026-12-18T16:38:44+00:00", "corrida": "50340044022", "nivel": "INFO", "tarea": "reportar_pdf", "evento": "terminó bien", "intentos": 1, "segundos": 1.1}
+{"momento_utc": "2026-12-18T16:38:44+00:00", "corrida": "50340044022", "nivel": "ERROR", "tarea": "monitoreo", "evento": "semáforo ROJO: 35 días sin dato real (máximo 3): fallo silencioso"}
