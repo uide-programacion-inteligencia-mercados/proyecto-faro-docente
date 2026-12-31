@@ -1,6 +1,6 @@
 {
-  "corrida": "52811357895",
-  "inicio_utc": "2026-12-30T22:21:18+00:00",
+  "corrida": "53016865849",
+  "inicio_utc": "2026-12-31T18:27:31+00:00",
   "tareas": [
     {
       "tarea": "banco_mundial",
@@ -12,7 +12,7 @@
       "tarea": "fmi",
       "estado": "ok",
       "intentos": 1,
-      "segundos": 0.5
+      "segundos": 0.4
     },
     {
       "tarea": "remax",
