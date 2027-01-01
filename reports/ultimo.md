@@ -1,5 +1,5 @@
 # Observatorio de Referencia · Mercado inmobiliario de Quito
-Reporte del 2026-12-31
+Reporte del 2027-01-01
 
 ## Lo más importante
 - Anuncios analizados: **106**
@@ -28,12 +28,12 @@ Reporte del 2026-12-31
 | Conocoto | 3 | 499 | 100,000 |
 | San Antonio | 3 | 395 | 110,000 |
 
-![Precio por m²](precio_m2_2026-12-31.png)
+![Precio por m²](precio_m2_2027-01-01.png)
 
 ## El entorno económico del Ecuador
 - Inflación anual (Banco Mundial): 0.7% (2025)
 - Crecimiento del PIB (Banco Mundial): 3.7% (2025)
-- Crecimiento del PIB (FMI): 3.7% (2025)
+- Crecimiento del PIB (FMI): 2.7% (2026)
 - Crédito al sector privado (% del PIB, Banco Mundial): 58.9% (2025)
 
 ## De dónde salen los datos
